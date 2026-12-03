@@ -1,0 +1,50 @@
+{
+  "id": "N03",
+  "title": "Ad change log review",
+  "prompt": "Find setting reversals and check approvals.",
+  "left_title": "Manual CSV review",
+  "right_title": "Local review CLI",
+  "left_steps": [
+    "Sort actions by account and timestamp",
+    "Match each reversal to its prior change",
+    "Check approvals and competing events"
+  ],
+  "right_steps": [
+    "Select actions, approvals, incidents and daily CSV",
+    "Run review.py for both reversal windows"
+  ],
+  "left_note": "Keep exposure separate from causal claims.",
+  "right_note": "Same synthetic CSVs; no causal verdict.",
+  "right_kind": "verified_local",
+  "result_title": "Reversal candidates",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "alpha:A2",
+      "3 h · UNKNOWN"
+    ],
+    [
+      "alpha:A3",
+      "2 h · MISMATCH"
+    ],
+    [
+      "Causal verdict",
+      "Unknown"
+    ]
+  ],
+  "evidence": "README.md#quick-start; review.py; examples/actions.csv",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "actions.csv",
+    "approvals.csv"
+  ],
+  "left_origin": "Files shown: 2 of 4",
+  "left_target": "Review spreadsheet",
+  "left_button": "Check reversals",
+  "right_actor": "Change review CLI",
+  "right_state": "Four review files selected",
+  "right_button": "Review changes",
+  "right_progress": "Matching actions and approvals",
+  "right_done": "Two candidates flagged"
+}

@@ -1,0 +1,6 @@
+account,action_id,object_id,field,timestamp,actor_id,actor_kind,before,after,approval_id
+alpha,A1,c1,daily_budget,2026-11-18T09:00:00Z,analyst,manual,100,120,p1
+beta,A1,c1,daily_budget,2026-11-18T10:00:00Z,operator,manual,120,100,p1
+alpha,A2,c1,daily_budget,2026-11-18T12:00:00Z,rule-7,automated,120,100,
+beta,A2,c1,daily_budget,2026-11-18T13:00:00Z,rule-7,automated,100,110,p2
+alpha,A3,c1,daily_budget,2026-11-18T14:00:00Z,analyst,manual,100,120,p3

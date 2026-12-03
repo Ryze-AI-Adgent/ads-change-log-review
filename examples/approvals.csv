@@ -1,0 +1,5 @@
+account,approval_id,object_id,field,approved_at,actor_id,before,after
+alpha,p1,c1,daily_budget,2026-11-18T08:00:00Z,analyst,100,120
+beta,p1,c1,daily_budget,2026-11-18T08:00:00Z,operator,120,100
+beta,p2,c1,daily_budget,2026-11-18T09:00:00Z,rule-7,100,110
+alpha,p3,c1,daily_budget,2026-11-18T13:00:00Z,analyst,100,125

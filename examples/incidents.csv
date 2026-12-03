@@ -1,0 +1,3 @@
+account,event_id,object_id,timestamp,summary
+alpha,outage-1,c1,2026-11-18T11:00:00Z,Synthetic storefront outage
+beta,outage-2,c1,2026-11-18T11:00:00Z,Synthetic catalog delay

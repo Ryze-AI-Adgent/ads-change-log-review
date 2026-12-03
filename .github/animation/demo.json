@@ -1,0 +1,31 @@
+{
+  "title": "Trace advertising budget reversals",
+  "mode": "Local Python / synthetic change, approval and incident logs",
+  "command": "python -B review.py examples/actions.csv examples/approvals.csv examples/incidents.csv examples/daily.csv",
+  "result": [
+    [
+      "green",
+      "Account alpha, action A1: MATCHED"
+    ],
+    [
+      "amber",
+      "Account alpha, action A2: UNKNOWN"
+    ],
+    [
+      "amber",
+      "Account alpha, action A3: MISMATCH"
+    ],
+    [
+      "text",
+      "alpha:A2 exposure: 3.0 hours"
+    ],
+    [
+      "muted",
+      "Competing event: outage-1"
+    ]
+  ],
+  "exit_code": 1,
+  "footer": "Selected JSON fields. The report leaves the causal verdict unset.",
+  "alt": "The change-log report flags two approval questions and one outage during a three-hour reversal.",
+  "capture_source_commit": "5a4a2ca0ddf930b5499edec40af4cf36b39d10f3"
+}
